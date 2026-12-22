@@ -20,7 +20,7 @@
 <body>
 <main>
 <h1>Reach Launcher - Privacy Policy</h1>
-<p class="meta">Effective December 9, 2026. App: Reach Launcher (com.reach.launcher). Developer: ThumbRail Apps.</p>
+<p class="meta">Effective December 21, 2026. App: Reach Launcher (com.reach.launcher). Developer: ThumbRail Apps.</p>
 
 <h2>The short version</h2>
 <p>Reach Launcher does not collect or share any personal data and sends nothing to the developer. It has no accounts, no analytics, no advertising and no tracking. The app's only use of the internet is fetching the small icon for each web link you add to your home screen, described below, and you can turn it off. Everything you set up stays on your phone.</p>
@@ -32,6 +32,9 @@
   <li>Web links you add to the home screen (name and address).</li>
   <li>Favorite contacts you choose. You pick a contact with Android's own contact picker, so the app never gets general access to your contacts. Only the name, number and photo of the contact you pick are saved, so a tap can go straight to Call or Message.</li>
   <li>Which apps are pinned or recently changed, and the widgets you place.</li>
+  <li>Your recent drawer searches (the last 50), so you can tap one to search again. You can clear them with the Clear button next to them in the drawer.</li>
+  <li>A count of how many times you open each app, used for "Most used" and for ranking search results.</li>
+  <li>The letter color you pick for a favorite contact.</li>
 </ul>
 <p>This data is not sent anywhere by the app. You can delete it at any time by clearing the app's storage in Android settings or by uninstalling the app.</p>
 
@@ -47,7 +50,7 @@
 <p>It does have the Internet permission, for one purpose only: site icons (next section).</p>
 
 <h2>Site icons</h2>
-<p>When you add a web link tile, the app can show that site's own icon instead of a plain letter. To do this, it makes a plain https request to the site you entered, first for its home page (to find the icon address) and then for the icon file itself. This happens once per site, and the icon is then kept on your phone, so later launches use no network. If the site has no usable icon, the app shows a letter and does not ask that site again for an hour.</p>
+<p>When you add a web link tile, the app can show that site's own icon instead of a plain letter. To do this, it makes a plain https request to the site you entered, first for its home page (to find the icon address) and then for the icon file itself. The icon is then kept on your phone, so launches use no network. About once a month the app asks the site again, so a changed icon shows up; if the site does not answer, the saved icon stays and the app tries again a day later. If a site has no usable icon, the app shows a letter and does not ask that site again for an hour.</p>
 <ul>
   <li>The site you chose receives an ordinary web request, which includes your IP address and the app's request headers, as any browser visit would. Reach Launcher sends nothing about you or your phone, and nothing is sent to the developer or to any other third party.</li>
   <li>The app does not use a favicon service, so no list of your links goes to anyone but the sites themselves.</li>
